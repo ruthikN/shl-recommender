@@ -1,0 +1,6 @@
+.env
+venv/
+__pycache__/
+raw_catalog.json
+test.json
+*.pyc
